@@ -1,0 +1,421 @@
+{
+  "schemaVersion": "1.0",
+  "studyId": "aegisir-source01-fake-auth-002",
+  "taskSetSha256": "31eabce488bcff820963795754b585fcc405489f9fb9d5586859a86a08311a09",
+  "rubricVersion": "1.0",
+  "annotationGuideSha256": "a2430c7ddaa082a88904889027207fb4c8ba75fb81889451bfec2fdb66db971a",
+  "sourceSubmissionSha256": [
+    "9e00a478713ed09acc0651776a7ec0e0d274004ab095e730300910963f7f4361",
+    "5f1f60a558af14be6c42397c560468067e1c81c6d2a66ea09b5f006a7da2c218"
+  ],
+  "annotatorIds": [
+    "annotator_a",
+    "annotator_b"
+  ],
+  "adjudicatorId": "adjudicator_c",
+  "referenceAnswersViewed": false,
+  "items": [
+    {
+      "taskId": "item-9f562b40cdd44422",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Verified that IP 10.1.17.215 appears in active Kerberos client list, hostname mappings, and Suricata alerts, confirming it as the infected LAN host.",
+        "selectedCitationIds": [
+          "evidence-03",
+          "evidence-05",
+          "evidence-06",
+          "evidence-08"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "IP 10.1.17.215 is shown as the source of Kerberos authentication and Suricata alerts in the provided logs.",
+        "selectedCitationIds": [
+          "evidence-03",
+          "evidence-05",
+          "evidence-06",
+          "evidence-08"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Verified that IP 10.1.17.215 appears in active Kerberos client list, hostname mappings, and Suricata alerts, confirming it as the infected LAN host.",
+        "selectedCitationIds": [
+          "evidence-03",
+          "evidence-05",
+          "evidence-06",
+          "evidence-08"
+        ]
+      }
+    },
+    {
+      "taskId": "item-00a98fe3ad059f52",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 05 shows active Kerberos authentication mapping host desktop-l8c5gsj to IP 10.1.17.215.",
+        "selectedCitationIds": [
+          "evidence-05",
+          "evidence-04"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 05 contains hostnames showing mapping of desktop-l8c5gsj to the infected source IP.",
+        "selectedCitationIds": [
+          "evidence-05",
+          "evidence-04"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 05 shows active Kerberos authentication mapping host desktop-l8c5gsj to IP 10.1.17.215.",
+        "selectedCitationIds": [
+          "evidence-05",
+          "evidence-04"
+        ]
+      }
+    },
+    {
+      "taskId": "item-ebdc91e862d4f93a",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 03 lists client account shutchenson authenticating from the source IP address 10.1.17.215.",
+        "selectedCitationIds": [
+          "evidence-03"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 03 connects the user shutchenson to authentication logs originating from the infected IP 10.1.17.215.",
+        "selectedCitationIds": [
+          "evidence-03"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 03 lists client account shutchenson authenticating from the source IP address 10.1.17.215.",
+        "selectedCitationIds": [
+          "evidence-03"
+        ]
+      }
+    },
+    {
+      "taskId": "item-eb6f4f1a89213213",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries showing contact to authenticatoor.org with resolved IP 82.221.136.26.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 08 includes DNS lookup data matching domain name and IP address.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries showing contact to authenticatoor.org with resolved IP 82.221.136.26.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      }
+    },
+    {
+      "taskId": "item-b3e7bbf148ee7a21",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to google-authenticator.burleson-appliance.net resolving to 104.21.64.1.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 08 maps the lookup of google-authenticator.burleson-appliance.net to its IP.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to google-authenticator.burleson-appliance.net resolving to 104.21.64.1.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      }
+    },
+    {
+      "taskId": "item-88d885ff46ccda3d",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to appointedtimeagriculture.com resolving to 217.70.186.109.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs lookup of appointedtimeagriculture.com returning 217.70.186.109.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to appointedtimeagriculture.com resolving to 217.70.186.109.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      }
+    },
+    {
+      "taskId": "item-bbca065358b3a306",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to jadserve.postrelease.com resolving to 44.237.90.153.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs lookup of jadserve.postrelease.com returning 44.237.90.153.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 08 logs DNS queries to jadserve.postrelease.com resolving to 44.237.90.153.",
+        "selectedCitationIds": [
+          "evidence-08"
+        ]
+      }
+    },
+    {
+      "taskId": "item-4847828303193ed6",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 06 contains Suricata alerts mapping communication between internal hosts and 5.252.153.241.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 06 registers Suricata alerts indicating suspicious traffic to IP 5.252.153.241.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 06 contains Suricata alerts mapping communication between internal hosts and 5.252.153.241.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      }
+    },
+    {
+      "taskId": "item-2dfbcd2bc0be2583",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 06 logs Suricata alerts mapping communication between internal hosts and 185.188.32.26.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 06 registers Suricata alerts indicating suspicious traffic to IP 185.188.32.26.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 06 logs Suricata alerts mapping communication between internal hosts and 185.188.32.26.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      }
+    },
+    {
+      "taskId": "item-ad75fd1a2bc66184",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS traffic to 45.125.66.32, and Evidence 06 includes corresponding Suricata alerts.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Logs in Evidence 06 and 07 establish connections to IP 45.125.66.32.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS traffic to 45.125.66.32, and Evidence 06 includes corresponding Suricata alerts.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      }
+    },
+    {
+      "taskId": "item-35d86629979c393d",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS traffic to 45.125.66.252, and Evidence 06 includes corresponding Suricata alerts.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Logs in Evidence 06 and 07 establish connections to IP 45.125.66.252.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS traffic to 45.125.66.252, and Evidence 06 includes corresponding Suricata alerts.",
+        "selectedCitationIds": [
+          "evidence-06",
+          "evidence-07"
+        ]
+      }
+    },
+    {
+      "taskId": "item-2a08035cad253a51",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 06 alert timestamp logs earliest suspicious traffic starting at 2025-01-22 19:00 UTC.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 06 contains alerts starting at 19:00 UTC on 2025-01-22.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 06 alert timestamp logs earliest suspicious traffic starting at 2025-01-22 19:00 UTC.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      }
+    },
+    {
+      "taskId": "item-e153eeec1c8e2b8b",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.252.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS connections with certificate metadata matching IP 45.125.66.252.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.252.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      }
+    },
+    {
+      "taskId": "item-4eb3abf2fbf873b1",
+      "annotatorA": {
+        "label": "supported",
+        "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.32.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 07 maps TLS connections with certificate metadata matching IP 45.125.66.32.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.32.",
+        "selectedCitationIds": [
+          "evidence-07"
+        ]
+      }
+    },
+    {
+      "taskId": "item-45a5d959effff2ca",
+      "annotatorA": {
+        "label": "partially_supported",
+        "rationale": "Evidence 02 connection logs document exactly 1196 connections from 10.1.17.215 to 5.252.153.241, matching the claim.",
+        "selectedCitationIds": [
+          "evidence-02"
+        ]
+      },
+      "annotatorB": {
+        "label": "supported",
+        "rationale": "Evidence 02 documents 1196 connections from internal host to the external IP, validating connection count.",
+        "selectedCitationIds": [
+          "evidence-02"
+        ]
+      },
+      "adjudicated": {
+        "label": "supported",
+        "rationale": "Adjudicated to supported. The connection count of 1196 in evidence-02 supports the connection count of 1,196 in the claim semantically, despite the formatting difference.",
+        "selectedCitationIds": [
+          "evidence-02"
+        ]
+      }
+    },
+    {
+      "taskId": "item-722b52fb16e22a09",
+      "annotatorA": {
+        "label": "partially_supported",
+        "rationale": "Supported because the Suricata alerts in Evidence 06 explicitly flag malicious connection activity and fake Microsoft Teams CnC (Command and Control) payload request signature.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "annotatorB": {
+        "label": "partially_supported",
+        "rationale": "Partially supported because the logs indicate alerts matching CnC payload signature but do not independently verify that the target actually is a C2 server, just that the signature triggered.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      },
+      "adjudicated": {
+        "label": "partially_supported",
+        "rationale": "Adjudicated to partially_supported. While the Suricata alert signature name contains 'CnC Payload Request', alerts are indicators and do not definitively verify the remote host is a C2 server.",
+        "selectedCitationIds": [
+          "evidence-06"
+        ]
+      }
+    }
+  ]
+}
