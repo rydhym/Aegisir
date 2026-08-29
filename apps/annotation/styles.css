@@ -1,0 +1,17 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background:#08111f; color:#e8eef8; }
+body { margin:0; background:radial-gradient(circle at top right,#17335b 0,transparent 32rem),#08111f; }
+main { width:min(980px,calc(100% - 32px)); margin:40px auto 80px; }
+header,section { background:#0e1b2d; border:1px solid #263b57; border-radius:16px; padding:24px; margin-bottom:20px; box-shadow:0 18px 50px #0005; }
+.eyebrow { color:#64d7c8; font-size:12px; font-weight:800; letter-spacing:.16em; }
+h1 { margin:.2rem 0; font-size:clamp(28px,5vw,48px); } h2 { margin-top:26px; font-size:16px; color:#aec4df; }
+.question { color:#9fb4ce; } blockquote { margin:12px 0; padding:18px; border-left:4px solid #64d7c8; background:#07101d; font-size:18px; }
+.scope-note { color:#9fb4ce; font-size:14px; }
+article { margin:12px 0; border:1px solid #273b55; border-radius:10px; overflow:hidden; } article h3 { margin:0; padding:10px 14px; background:#14243a; font-size:13px; }
+pre { margin:0; padding:14px; white-space:pre-wrap; overflow-wrap:anywhere; max-height:280px; overflow:auto; color:#c8d4e5; }
+.rubric { margin:20px 0; border:1px solid #304763; border-radius:10px; padding:12px 14px; } .rubric summary { cursor:pointer; font-weight:700; } .rubric dt { color:#64d7c8; font-weight:700; margin-top:10px; } .rubric dd { color:#b9c9dc; margin:2px 0 0; }
+fieldset { border:1px solid #304763; border-radius:10px; padding:14px; margin-top:22px; } fieldset label { display:inline-block; margin:8px 18px 8px 0; }
+.field { display:grid; gap:8px; margin:18px 0; } textarea,input { box-sizing:border-box; width:100%; background:#07101d; color:#e8eef8; border:1px solid #354d6b; border-radius:8px; padding:12px; }
+input[type=radio],input[type=checkbox] { width:auto; } .actions { display:flex; justify-content:space-between; margin-top:20px; }
+button { border:0; border-radius:8px; padding:11px 18px; background:#64d7c8; color:#04131a; font-weight:800; cursor:pointer; } button:disabled { opacity:.4; cursor:not-allowed; }
+#start a { color:#7fe7d9; } #start button + button { margin-left:10px; } .danger { background:#422334; color:#ffd6df; } #task-error,#start-error,#export-error { color:#ff9d9d; }
+#export label { display:block; margin:12px 0; } #export .danger { display:block; margin-top:24px; }

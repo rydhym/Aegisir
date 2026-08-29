@@ -1,0 +1,31 @@
+{
+  "name": "aegisir",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence-grounded cloud incident triage research platform",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/cli.ts",
+    "demo:baseline": "tsx src/baseline-cli.ts",
+    "verify:artifact": "tsx src/artifact-verification.ts",
+    "demo:fake-auth-b6": "tsx src/fake-auth-extension.ts",
+    "verify:parity": "tsx src/reproduction-parity-cli.ts",
+    "verify:retrieval": "research\\baseline\\.venv\\Scripts\\python.exe research\\baseline\\scripts\\rebuild_fake_auth_retrieval.py",
+    "export:b2-bundle": "research\\baseline\\.venv\\Scripts\\python.exe research\\baseline\\scripts\\export_sanitized_b2_bundle.py",
+    "experiment:matrix": "tsx src/fake-auth-matrix.ts",
+    "prepare:annotations": "tsx src/prepare-annotations.ts",
+    "annotation:serve": "tsx src/annotation-server.ts",
+    "evaluate:annotations": "tsx src/evaluate-annotations.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}

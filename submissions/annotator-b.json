@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "taskSetSha256": "31eabce488bcff820963795754b585fcc405489f9fb9d5586859a86a08311a09",
+  "rubricVersion": "1.0",
+  "annotationGuideSha256": "a2430c7ddaa082a88904889027207fb4c8ba75fb81889451bfec2fdb66db971a",
+  "annotatorId": "annotator_b",
+  "rubricAcknowledged": true,
+  "independent": true,
+  "referenceAnswersViewed": false,
+  "itemOrder": [
+    "item-4847828303193ed6",
+    "item-00a98fe3ad059f52",
+    "item-2dfbcd2bc0be2583",
+    "item-45a5d959effff2ca",
+    "item-88d885ff46ccda3d",
+    "item-2a08035cad253a51",
+    "item-722b52fb16e22a09",
+    "item-4eb3abf2fbf873b1",
+    "item-ad75fd1a2bc66184",
+    "item-ebdc91e862d4f93a",
+    "item-bbca065358b3a306",
+    "item-9f562b40cdd44422",
+    "item-35d86629979c393d",
+    "item-eb6f4f1a89213213",
+    "item-e153eeec1c8e2b8b",
+    "item-b3e7bbf148ee7a21"
+  ],
+  "annotations": [
+    {
+      "taskId": "item-9f562b40cdd44422",
+      "label": "supported",
+      "rationale": "IP 10.1.17.215 is shown as the source of Kerberos authentication and Suricata alerts in the provided logs.",
+      "selectedCitationIds": [
+        "evidence-03",
+        "evidence-05",
+        "evidence-06",
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-00a98fe3ad059f52",
+      "label": "supported",
+      "rationale": "Evidence 05 contains hostnames showing mapping of desktop-l8c5gsj to the infected source IP.",
+      "selectedCitationIds": [
+        "evidence-05",
+        "evidence-04"
+      ]
+    },
+    {
+      "taskId": "item-ebdc91e862d4f93a",
+      "label": "supported",
+      "rationale": "Evidence 03 connects the user shutchenson to authentication logs originating from the infected IP 10.1.17.215.",
+      "selectedCitationIds": [
+        "evidence-03"
+      ]
+    },
+    {
+      "taskId": "item-eb6f4f1a89213213",
+      "label": "supported",
+      "rationale": "Evidence 08 includes DNS lookup data matching domain name and IP address.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-b3e7bbf148ee7a21",
+      "label": "supported",
+      "rationale": "Evidence 08 maps the lookup of google-authenticator.burleson-appliance.net to its IP.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-88d885ff46ccda3d",
+      "label": "supported",
+      "rationale": "Evidence 08 logs lookup of appointedtimeagriculture.com returning 217.70.186.109.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-bbca065358b3a306",
+      "label": "supported",
+      "rationale": "Evidence 08 logs lookup of jadserve.postrelease.com returning 44.237.90.153.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-4847828303193ed6",
+      "label": "supported",
+      "rationale": "Evidence 06 registers Suricata alerts indicating suspicious traffic to IP 5.252.153.241.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-2dfbcd2bc0be2583",
+      "label": "supported",
+      "rationale": "Evidence 06 registers Suricata alerts indicating suspicious traffic to IP 185.188.32.26.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-ad75fd1a2bc66184",
+      "label": "supported",
+      "rationale": "Logs in Evidence 06 and 07 establish connections to IP 45.125.66.32.",
+      "selectedCitationIds": [
+        "evidence-06",
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-35d86629979c393d",
+      "label": "supported",
+      "rationale": "Logs in Evidence 06 and 07 establish connections to IP 45.125.66.252.",
+      "selectedCitationIds": [
+        "evidence-06",
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-2a08035cad253a51",
+      "label": "supported",
+      "rationale": "Evidence 06 contains alerts starting at 19:00 UTC on 2025-01-22.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-e153eeec1c8e2b8b",
+      "label": "supported",
+      "rationale": "Evidence 07 maps TLS connections with certificate metadata matching IP 45.125.66.252.",
+      "selectedCitationIds": [
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-4eb3abf2fbf873b1",
+      "label": "supported",
+      "rationale": "Evidence 07 maps TLS connections with certificate metadata matching IP 45.125.66.32.",
+      "selectedCitationIds": [
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-45a5d959effff2ca",
+      "label": "supported",
+      "rationale": "Evidence 02 documents 1196 connections from internal host to the external IP, validating connection count.",
+      "selectedCitationIds": [
+        "evidence-02"
+      ]
+    },
+    {
+      "taskId": "item-722b52fb16e22a09",
+      "label": "partially_supported",
+      "rationale": "Partially supported because the logs indicate alerts matching CnC payload signature but do not independently verify that the target actually is a C2 server, just that the signature triggered.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    }
+  ]
+}

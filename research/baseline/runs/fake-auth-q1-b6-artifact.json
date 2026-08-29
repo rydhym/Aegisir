@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0",
+  "condition": "B6-extension-over-frozen-b2",
+  "parentArtifact": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+  "question": 1,
+  "modelInvoked": false,
+  "referenceAnswersExposed": false,
+  "actionMode": "analysis-only",
+  "claim": {
+    "id": "fake-auth-q1-final-answer",
+    "text": "10.1.17.215",
+    "citedDocumentIds": [
+      "suspicious_domains_result.json",
+      "suricata_alerts_result.json",
+      "kerberos_hostnames_result.json",
+      "kerberos_clients_result.json"
+    ]
+  },
+  "verification": {
+    "claimId": "fake-auth-q1-final-answer",
+    "decision": "accepted",
+    "supportingDocumentIds": [
+      "suspicious_domains_result.json",
+      "suricata_alerts_result.json",
+      "kerberos_hostnames_result.json",
+      "kerberos_clients_result.json"
+    ],
+    "invalidCitationIds": [],
+    "reasons": []
+  },
+  "skepticReview": {
+    "claimId": "fake-auth-q1-final-answer",
+    "challenged": false,
+    "findings": []
+  },
+  "judge": {
+    "decision": "accept",
+    "acceptedClaimIds": [
+      "fake-auth-q1-final-answer"
+    ],
+    "rejectedClaimIds": [],
+    "reason": "all-claims-supported",
+    "recommendedAction": "record-analysis-only"
+  }
+}

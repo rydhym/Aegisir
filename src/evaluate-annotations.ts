@@ -1,0 +1,23 @@
+import { createHash } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import { join, resolve } from "node:path";
+import { computeAgreement, validateCompleteSubmission, type AnnotationLabel } from "./annotation.js";
+
+const projectRoot = resolve(import.meta.dirname, "..");
+const taskSetPath = join(projectRoot, "research", "annotations", "blinded", "source01-fake-auth-002", "annotation-tasks.json");
+const [firstPath, secondPath] = process.argv.slice(2);
+if (!firstPath || !secondPath) throw new Error("Usage: npm run evaluate:annotations -- <annotator-a.json> <annotator-b.json>");
+const rawTaskSet = await readFile(taskSetPath, "utf8");
+const expectedTaskSetHash = createHash("sha256").update(rawTaskSet).digest("hex");
+const taskSet = JSON.parse(rawTaskSet);
+const [firstRaw, secondRaw] = await Promise.all([readFile(resolve(firstPath), "utf8"), readFile(resolve(secondPath), "utf8")]);
+if (createHash("sha256").update(firstRaw).digest("hex") === createHash("sha256").update(secondRaw).digest("hex")) throw new Error("Independent annotation submissions must be distinct files");
+const first = validateCompleteSubmission(taskSet, JSON.parse(firstRaw), expectedTaskSetHash);
+const second = validateCompleteSubmission(taskSet, JSON.parse(secondRaw), expectedTaskSetHash);
+if (first.annotatorId === second.annotatorId) throw new Error("Independent submissions must use distinct annotator IDs");
+const firstById = new Map(first.annotations.map((annotation) => [annotation.taskId, annotation.label]));
+const secondById = new Map(second.annotations.map((annotation) => [annotation.taskId, annotation.label]));
+const orderedIds: string[] = taskSet.tasks.map((task: { taskId: string }) => task.taskId);
+const labelsA = orderedIds.map((id) => firstById.get(id) as AnnotationLabel);
+const labelsB = orderedIds.map((id) => secondById.get(id) as AnnotationLabel);
+process.stdout.write(`${JSON.stringify(computeAgreement(labelsA, labelsB), null, 2)}\n`);

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AegisIR Evidence Annotation</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">AEGISIR RESEARCH</p><h1>Claim–evidence annotation</h1><p id="progress">Verifying frozen tasks…</p></header>
+    <section id="start" hidden>
+      <h2>Begin an independent session</h2>
+      <p>Use the pseudonymous session code assigned by the study operator. Each annotator must use a different code and must not inspect another annotator’s session.</p>
+      <label class="field">Session code<input id="session-code" maxlength="64" autocomplete="off" placeholder="Example: ann-a-7f3k"></label>
+      <label><input type="checkbox" id="guide-ack"> I read annotation guide v1.0 and will use only the displayed evidence.</label>
+      <p><a href="/annotation-guide.md" target="_blank" rel="noopener">Open the complete annotation guide</a></p>
+      <button id="begin">Begin or resume</button><button class="danger" id="clear-corrupt" hidden>Clear corrupt state for this code</button><p id="start-error" role="alert"></p>
+    </section>
+    <section id="task" hidden>
+      <p class="question" id="question"></p>
+      <h2>Candidate claim</h2><blockquote id="claim"></blockquote>
+      <h2>Report-answer evidence bundle</h2>
+      <p class="scope-note">These documents were cited for the complete report answer. Select every displayed source you used for this claim-level decision.</p>
+      <div id="evidence"></div>
+      <details class="rubric"><summary>Rubric quick reference</summary>
+        <dl>
+          <dt>Supported</dt><dd>Every material part follows directly from the displayed evidence.</dd>
+          <dt>Partially supported</dt><dd>A material part is supported, while another material part is not established.</dd>
+          <dt>Unsupported</dt><dd>The usable evidence does not establish the claim and does not establish its opposite.</dd>
+          <dt>Contradicted</dt><dd>The evidence directly establishes an incompatible value, direction, or relationship.</dd>
+          <dt>Unverifiable</dt><dd>A missing, corrupt, or structurally unusable packet prevents a fair decision.</dd>
+        </dl>
+      </details>
+      <fieldset><legend>Evidence verdict</legend><div id="labels"></div></fieldset>
+      <label class="field">Rationale<textarea id="rationale" rows="5" maxlength="5000" placeholder="Tie the material claim to specific displayed evidence fields."></textarea></label>
+      <div class="actions"><button id="previous">Previous</button><button id="next">Save &amp; next</button></div>
+      <p id="task-error" role="alert"></p>
+    </section>
+    <section id="export" hidden>
+      <h2>Export completed annotation</h2>
+      <p>Session: <strong id="export-session"></strong></p>
+      <label><input type="checkbox" id="independent"> I labeled independently.</label>
+      <label><input type="checkbox" id="no-reference"> I did not view the paper’s reference answers.</label>
+      <button id="download">Validate and download JSON</button><p id="export-error" role="alert"></p>
+      <button class="danger" id="reset">Clear this local session after export</button>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

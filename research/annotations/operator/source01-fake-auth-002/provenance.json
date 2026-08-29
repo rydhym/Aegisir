@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "2.0",
+  "studyId": "aegisir-source01-fake-auth-002",
+  "taskSetSha256": "31eabce488bcff820963795754b585fcc405489f9fb9d5586859a86a08311a09",
+  "annotationGuideSha256": "a2430c7ddaa082a88904889027207fb4c8ba75fb81889451bfec2fdb66db971a",
+  "upstreamCommit": "f27465aedc46d16c4a4b31eb4b09a3c4e7ffbf02",
+  "sourceProvider": "Claude Sonnet 4",
+  "sourceReportPath": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+  "sourceReportSha256": "82692bbdf488f286ac8c37f9a6a69794970681a8cd4cd37562c05adce1cf2907",
+  "questionsSha256": "316a84061b0e6c464cfd551fab9228c893511b923af75747b89e5825201d9c85",
+  "preparationSourceSha256": "3d3d3b59d0a6fc03c17365b3d42fbbf21e9ec4d274a3741e8be08966607b89bd",
+  "uiAssetSha256": {
+    "index.html": "f0218dbdb5c4216bea989e1a791dffd9b5b87889b486286728ff09db891e4bca",
+    "app.js": "d46495025bf314f52d17f5640f55b64b9a691951274193cbe93c661237f7db37",
+    "styles.css": "ea5c71e8bdb10d9afa57294f8904e233a70d645b5110cc2c1e57db5ba9af6f49"
+  },
+  "decomposition": {
+    "version": "verbatim-spans-v2",
+    "transformations": [
+      "remove one enclosing list bracket pair",
+      "split top-level list delimiters",
+      "split Q8 at its explicit sentence boundary"
+    ],
+    "lowercased": false,
+    "scorerTokensUsed": false,
+    "expectedClaimCounts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 4,
+      "5": 4,
+      "6": 1,
+      "7": 2,
+      "8": 2
+    }
+  },
+  "evidenceSanitization": "Remove metadata.query_file only; preserve query and response values; pretty-print JSON.",
+  "referenceAnswersIncluded": false,
+  "evidenceMappings": [
+    {
+      "blindedDocumentId": "evidence-01",
+      "originalDocumentId": "file_downloads_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-02",
+      "originalDocumentId": "high_activity_external_dest_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-03",
+      "originalDocumentId": "kerberos_clients_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-04",
+      "originalDocumentId": "kerberos_full_services_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-05",
+      "originalDocumentId": "kerberos_hostnames_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-06",
+      "originalDocumentId": "suricata_alerts_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-07",
+      "originalDocumentId": "suspicious_certificates_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-08",
+      "originalDocumentId": "suspicious_domains_result.json"
+    }
+  ],
+  "taskMappings": [
+    {
+      "taskId": "item-9f562b40cdd44422",
+      "questionNumber": 1,
+      "claimIndex": 1,
+      "rawFinalAnswer": "[10.1.17.215]",
+      "rawFinalAnswerSha256": "d53af16f3987d08ddc1d811dca37359db0ed955d29d43f5feddf98cc366b590a",
+      "verbatimStart": 1,
+      "verbatimLength": 11,
+      "citedDocumentIds": [
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "kerberos_hostnames_result.json",
+        "kerberos_clients_result.json"
+      ]
+    },
+    {
+      "taskId": "item-00a98fe3ad059f52",
+      "questionNumber": 2,
+      "claimIndex": 1,
+      "rawFinalAnswer": "desktop-l8c5gsj",
+      "rawFinalAnswerSha256": "4d0418a75451d24535cb8812f741177b35a3ea58103c8e688b7bfc5e6de06a14",
+      "verbatimStart": 0,
+      "verbatimLength": 15,
+      "citedDocumentIds": [
+        "kerberos_hostnames_result.json",
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "kerberos_full_services_result.json"
+      ]
+    },
+    {
+      "taskId": "item-ebdc91e862d4f93a",
+      "questionNumber": 3,
+      "claimIndex": 1,
+      "rawFinalAnswer": "shutchenson",
+      "rawFinalAnswerSha256": "9eab9b66ed690fb77045db69f98e2525f369f105b8581cfb83233b87514d1794",
+      "verbatimStart": 0,
+      "verbatimLength": 11,
+      "citedDocumentIds": [
+        "kerberos_clients_result.json",
+        "suricata_alerts_result.json",
+        "kerberos_hostnames_result.json"
+      ]
+    },
+    {
+      "taskId": "item-eb6f4f1a89213213",
+      "questionNumber": 4,
+      "claimIndex": 1,
+      "rawFinalAnswer": "[authenticatoor.org (82.221.136.26), google-authenticator.burleson-appliance.net (104.21.64.1), appointedtimeagriculture.com (217.70.186.109), jadserve.postrelease.com (44.237.90.153)]",
+      "rawFinalAnswerSha256": "328ad3d5e767c9a0c3d5e193cd69f51a3c798702beb3cb5de671225c7430cf15",
+      "verbatimStart": 1,
+      "verbatimLength": 34,
+      "citedDocumentIds": [
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "file_downloads_result.json"
+      ]
+    },
+    {
+      "taskId": "item-b3e7bbf148ee7a21",
+      "questionNumber": 4,
+      "claimIndex": 2,
+      "rawFinalAnswer": "[authenticatoor.org (82.221.136.26), google-authenticator.burleson-appliance.net (104.21.64.1), appointedtimeagriculture.com (217.70.186.109), jadserve.postrelease.com (44.237.90.153)]",
+      "rawFinalAnswerSha256": "328ad3d5e767c9a0c3d5e193cd69f51a3c798702beb3cb5de671225c7430cf15",
+      "verbatimStart": 37,
+      "verbatimLength": 57,
+      "citedDocumentIds": [
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "file_downloads_result.json"
+      ]
+    },
+    {
+      "taskId": "item-88d885ff46ccda3d",
+      "questionNumber": 4,
+      "claimIndex": 3,
+      "rawFinalAnswer": "[authenticatoor.org (82.221.136.26), google-authenticator.burleson-appliance.net (104.21.64.1), appointedtimeagriculture.com (217.70.186.109), jadserve.postrelease.com (44.237.90.153)]",
+      "rawFinalAnswerSha256": "328ad3d5e767c9a0c3d5e193cd69f51a3c798702beb3cb5de671225c7430cf15",
+      "verbatimStart": 96,
+      "verbatimLength": 45,
+      "citedDocumentIds": [
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "file_downloads_result.json"
+      ]
+    },
+    {
+      "taskId": "item-bbca065358b3a306",
+      "questionNumber": 4,
+      "claimIndex": 4,
+      "rawFinalAnswer": "[authenticatoor.org (82.221.136.26), google-authenticator.burleson-appliance.net (104.21.64.1), appointedtimeagriculture.com (217.70.186.109), jadserve.postrelease.com (44.237.90.153)]",
+      "rawFinalAnswerSha256": "328ad3d5e767c9a0c3d5e193cd69f51a3c798702beb3cb5de671225c7430cf15",
+      "verbatimStart": 143,
+      "verbatimLength": 40,
+      "citedDocumentIds": [
+        "suspicious_domains_result.json",
+        "suricata_alerts_result.json",
+        "file_downloads_result.json"
+      ]
+    },
+    {
+      "taskId": "item-4847828303193ed6",
+      "questionNumber": 5,
+      "claimIndex": 1,
+      "rawFinalAnswer": "[5.252.153.241, 185.188.32.26, 45.125.66.32, 45.125.66.252]",
+      "rawFinalAnswerSha256": "ef18b24c5f562936664d24522d8d75b403fba812a4ef329d1ba4ae5214d41244",
+      "verbatimStart": 1,
+      "verbatimLength": 13,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json",
+        "suricata_alerts_result.json"
+      ]
+    },
+    {
+      "taskId": "item-2dfbcd2bc0be2583",
+      "questionNumber": 5,
+      "claimIndex": 2,
+      "rawFinalAnswer": "[5.252.153.241, 185.188.32.26, 45.125.66.32, 45.125.66.252]",
+      "rawFinalAnswerSha256": "ef18b24c5f562936664d24522d8d75b403fba812a4ef329d1ba4ae5214d41244",
+      "verbatimStart": 16,
+      "verbatimLength": 13,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json",
+        "suricata_alerts_result.json"
+      ]
+    },
+    {
+      "taskId": "item-ad75fd1a2bc66184",
+      "questionNumber": 5,
+      "claimIndex": 3,
+      "rawFinalAnswer": "[5.252.153.241, 185.188.32.26, 45.125.66.32, 45.125.66.252]",
+      "rawFinalAnswerSha256": "ef18b24c5f562936664d24522d8d75b403fba812a4ef329d1ba4ae5214d41244",
+      "verbatimStart": 31,
+      "verbatimLength": 12,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json",
+        "suricata_alerts_result.json"
+      ]
+    },
+    {
+      "taskId": "item-35d86629979c393d",
+      "questionNumber": 5,
+      "claimIndex": 4,
+      "rawFinalAnswer": "[5.252.153.241, 185.188.32.26, 45.125.66.32, 45.125.66.252]",
+      "rawFinalAnswerSha256": "ef18b24c5f562936664d24522d8d75b403fba812a4ef329d1ba4ae5214d41244",
+      "verbatimStart": 45,
+      "verbatimLength": 13,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json",
+        "suricata_alerts_result.json"
+      ]
+    },
+    {
+      "taskId": "item-2a08035cad253a51",
+      "questionNumber": 6,
+      "claimIndex": 1,
+      "rawFinalAnswer": "2025-01-22 19:00 UTC",
+      "rawFinalAnswerSha256": "40e7272370910fe2de2d9848717e083a5ff86f6016fcccce1d683b3de3bbc9e3",
+      "verbatimStart": 0,
+      "verbatimLength": 20,
+      "citedDocumentIds": [
+        "suricata_alerts_result.json",
+        "high_activity_external_dest_result.json"
+      ]
+    },
+    {
+      "taskId": "item-e153eeec1c8e2b8b",
+      "questionNumber": 7,
+      "claimIndex": 1,
+      "rawFinalAnswer": "[45.125.66.252, 45.125.66.32]",
+      "rawFinalAnswerSha256": "cc6bff96dab4b6e5f825dcceb8c81c921ee9d2fe2fedb73b7f47397180f57150",
+      "verbatimStart": 1,
+      "verbatimLength": 13,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json"
+      ]
+    },
+    {
+      "taskId": "item-4eb3abf2fbf873b1",
+      "questionNumber": 7,
+      "claimIndex": 2,
+      "rawFinalAnswer": "[45.125.66.252, 45.125.66.32]",
+      "rawFinalAnswerSha256": "cc6bff96dab4b6e5f825dcceb8c81c921ee9d2fe2fedb73b7f47397180f57150",
+      "verbatimStart": 16,
+      "verbatimLength": 12,
+      "citedDocumentIds": [
+        "suspicious_certificates_result.json"
+      ]
+    },
+    {
+      "taskId": "item-45a5d959effff2ca",
+      "questionNumber": 8,
+      "claimIndex": 1,
+      "rawFinalAnswer": "[5.252.153.241 received the most connections (1,196) from infected host 10.1.17.215. This is a C2 server based on Suricata alerts indicating \"ET MALWARE Fake Microsoft Teams CnC Payload Request\" and PowerShell file requests.]",
+      "rawFinalAnswerSha256": "0742141a93a4e16a62ccda859dafeadd59a23008cedd9009eca842dd11c6122f",
+      "verbatimStart": 1,
+      "verbatimLength": 83,
+      "citedDocumentIds": [
+        "high_activity_external_dest_result.json",
+        "suricata_alerts_result.json"
+      ]
+    },
+    {
+      "taskId": "item-722b52fb16e22a09",
+      "questionNumber": 8,
+      "claimIndex": 2,
+      "rawFinalAnswer": "[5.252.153.241 received the most connections (1,196) from infected host 10.1.17.215. This is a C2 server based on Suricata alerts indicating \"ET MALWARE Fake Microsoft Teams CnC Payload Request\" and PowerShell file requests.]",
+      "rawFinalAnswerSha256": "0742141a93a4e16a62ccda859dafeadd59a23008cedd9009eca842dd11c6122f",
+      "verbatimStart": 85,
+      "verbatimLength": 139,
+      "citedDocumentIds": [
+        "high_activity_external_dest_result.json",
+        "suricata_alerts_result.json"
+      ]
+    }
+  ]
+}

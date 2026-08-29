@@ -1,0 +1,5893 @@
+{
+  "schemaVersion": "1.0",
+  "scenario": "fake_auth",
+  "condition": "deterministic-b3-b6-engineering-ablation",
+  "parentBundle": "../fake-auth-b2-sanitized-001/b2-bundle.json",
+  "extensionModelInvoked": false,
+  "referenceAnswersExposedToExtension": false,
+  "semanticEntailmentClaimed": false,
+  "metricDefinitions": {
+    "citationIdResolutionRate": "fraction of cited filenames that resolve to one of the eight released fake_auth source files; not citation correctness",
+    "lexicalSupportGatePassRate": "fraction of extracted atomic answer tokens passing deterministic token/source-ID checks; not semantic entailment",
+    "skepticChallengeRate": "fraction of atomic answer tokens challenged by version-1 deterministic overstatement/counterevidence heuristics"
+  },
+  "metrics": {
+    "total": 64,
+    "answered": 63,
+    "atomicClaims": 197,
+    "lexicalSupportGatePassed": 135,
+    "challengedAtomicClaims": 2,
+    "citationIdsTotal": 135,
+    "citationIdsResolved": 133,
+    "accepted": 55,
+    "limited": 2,
+    "abstained": 7,
+    "citationIdResolutionRate": 0.9851851851851852,
+    "lexicalSupportGatePassRate": 0.6852791878172588,
+    "skepticChallengeRate": 0.01015228426395939,
+    "judgeAbstentionRate": 0.109375
+  },
+  "providerMetrics": {
+    "Claude Sonnet 4": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 16,
+      "lexicalSupportGatePassed": 15,
+      "challengedAtomicClaims": 1,
+      "citationIdsTotal": 21,
+      "citationIdsResolved": 21,
+      "accepted": 7,
+      "limited": 1,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 0.9375,
+      "skepticChallengeRate": 0.0625,
+      "judgeAbstentionRate": 0
+    },
+    "Cisco 8B": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 62,
+      "lexicalSupportGatePassed": 3,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 14,
+      "citationIdsResolved": 13,
+      "accepted": 3,
+      "limited": 0,
+      "abstained": 5,
+      "citationIdResolutionRate": 0.9285714285714286,
+      "lexicalSupportGatePassRate": 0.04838709677419355,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0.625
+    },
+    "DeepSeek V3": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 14,
+      "lexicalSupportGatePassed": 13,
+      "challengedAtomicClaims": 1,
+      "citationIdsTotal": 20,
+      "citationIdsResolved": 20,
+      "accepted": 7,
+      "limited": 1,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 0.9285714285714286,
+      "skepticChallengeRate": 0.07142857142857142,
+      "judgeAbstentionRate": 0
+    },
+    "Ollama 3.1:70b": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 14,
+      "lexicalSupportGatePassed": 14,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 17,
+      "citationIdsResolved": 17,
+      "accepted": 8,
+      "limited": 0,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 1,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0
+    },
+    "GPT-4": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 28,
+      "lexicalSupportGatePassed": 28,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 16,
+      "citationIdsResolved": 16,
+      "accepted": 8,
+      "limited": 0,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 1,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0
+    },
+    "GPT-4o": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 24,
+      "lexicalSupportGatePassed": 24,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 15,
+      "citationIdsResolved": 15,
+      "accepted": 8,
+      "limited": 0,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 1,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0
+    },
+    "GPT-5.2": {
+      "total": 8,
+      "answered": 8,
+      "atomicClaims": 28,
+      "lexicalSupportGatePassed": 28,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 16,
+      "citationIdsResolved": 16,
+      "accepted": 8,
+      "limited": 0,
+      "abstained": 0,
+      "citationIdResolutionRate": 1,
+      "lexicalSupportGatePassRate": 1,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0
+    },
+    "GPT-5-mini": {
+      "total": 8,
+      "answered": 7,
+      "atomicClaims": 11,
+      "lexicalSupportGatePassed": 10,
+      "challengedAtomicClaims": 0,
+      "citationIdsTotal": 16,
+      "citationIdsResolved": 15,
+      "accepted": 6,
+      "limited": 0,
+      "abstained": 2,
+      "citationIdResolutionRate": 0.9375,
+      "lexicalSupportGatePassRate": 0.9090909090909091,
+      "skepticChallengeRate": 0,
+      "judgeAbstentionRate": 0.25
+    }
+  },
+  "results": [
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q3-a1",
+          "text": "shutchenson",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q4-a1",
+          "text": "appointedtimeagriculture.com (217.70.186.109)",
+          "citedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q4-a2",
+          "text": "authenticatoor.org (82.221.136.26)",
+          "citedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q4-a3",
+          "text": "google-authenticator.burleson-appliance.net (104.21.64.1)",
+          "citedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q4-a4",
+          "text": "jadserve.postrelease.com (44.237.90.153)",
+          "citedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q4-a4",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q4-a1",
+          "claude-sonnet-4-q4-a2",
+          "claude-sonnet-4-q4-a3",
+          "claude-sonnet-4-q4-a4"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q5-a1",
+          "text": "185.188.32.26",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q5-a2",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q5-a3",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q5-a4",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q5-a4",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q5-a1",
+          "claude-sonnet-4-q5-a2",
+          "claude-sonnet-4-q5-a3",
+          "claude-sonnet-4-q5-a4"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q6-a1",
+          "text": "2025-01-22 19:00 utc",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q7-a1",
+          "claude-sonnet-4-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Claude Sonnet 4",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "claude-sonnet-4-q8-a1",
+          "text": "196) from infected host 10.1.17.215. this is a c2 server based on suricata alerts indicating \"et malware fake microsoft teams cnc payload request\" and powershell file requests.",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        },
+        {
+          "id": "claude-sonnet-4-q8-a2",
+          "text": "5.252.153.241 received the most connections (1",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "claude-sonnet-4-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "claude-sonnet-4-q8-a2",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "insufficient-direct-support"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "claude-sonnet-4-q8-a1",
+          "challenged": true,
+          "findings": [
+            {
+              "kind": "weak-support",
+              "documentIds": [
+                "high_activity_external_dest_result.json",
+                "suricata_alerts_result.json"
+              ]
+            }
+          ]
+        },
+        {
+          "claimId": "claude-sonnet-4-q8-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept-with-limitations",
+        "acceptedClaimIds": [
+          "claude-sonnet-4-q8-a1"
+        ],
+        "rejectedClaimIds": [
+          "claude-sonnet-4-q8-a2"
+        ],
+        "reason": "some-claims-challenged",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "cisco-8b-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "cisco-8b-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q3-a1",
+          "text": "shutchenson",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "cisco-8b-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q4-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a2",
+          "text": "5.252.153.241",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a3",
+          "text": "et info ps1 powershell file request",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a4",
+          "text": "et malware fake microsoft teams cnc payload request (get)",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a5",
+          "text": "img-s-msn-com.akamaized.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a6",
+          "text": "oneclient.sfx.ms",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q4-a7",
+          "text": "px.owneriq.net",
+          "citedDocumentIds": []
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q4-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a2",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a3",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a4",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a5",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a6",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q4-a7",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q4-a7",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "cisco-8b-q4-a1",
+          "cisco-8b-q4-a2",
+          "cisco-8b-q4-a3",
+          "cisco-8b-q4-a4",
+          "cisco-8b-q4-a5",
+          "cisco-8b-q4-a6",
+          "cisco-8b-q4-a7"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q5-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a2",
+          "text": "104.18.8.76",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a3",
+          "text": "104.21.64.1",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a4",
+          "text": "151.101.1.181",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a5",
+          "text": "185.188.32.26",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a6",
+          "text": "192.132.33.69",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a7",
+          "text": "217.70.186.109",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a8",
+          "text": "23.199.168.146",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a9",
+          "text": "23.205.110.12",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a10",
+          "text": "23.205.110.59",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a11",
+          "text": "23.207.164.186",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a12",
+          "text": "23.212.73.35",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a13",
+          "text": "23.41.241.15",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a14",
+          "text": "23.55.124.236",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a15",
+          "text": "23.55.125.39",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a16",
+          "text": "3.82.67.153",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a17",
+          "text": "35.71.139.29",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a18",
+          "text": "35.84.233.181",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a19",
+          "text": "44.237.90.153",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a20",
+          "text": "45.125.66.252",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a21",
+          "text": "45.125.66.32",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a22",
+          "text": "5.252.153.241",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a23",
+          "text": "52.32.135.66",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a24",
+          "text": "82.221.136.26",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a25",
+          "text": "ag.innovid",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a26",
+          "text": "ag.innovid.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a27",
+          "text": "appointedtimeagriculture.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a28",
+          "text": "assets.adobedtm",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a29",
+          "text": "assets.adobedtm.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a30",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a31",
+          "text": "bttrack.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a32",
+          "text": "c.go-mpulse.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a33",
+          "text": "com.akamaized",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a34",
+          "text": "dmpsync.3lift.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a35",
+          "text": "dpm.demdex",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a36",
+          "text": "dpm.demdex.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a37",
+          "text": "ds.reson8.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a38",
+          "text": "img-s-msn-com.akamaized.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a39",
+          "text": "jadserve.postrelease",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a40",
+          "text": "jadserve.postrelease.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a41",
+          "text": "mpulse.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a42",
+          "text": "mscom.demdex",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a43",
+          "text": "mscom.demdex.net",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a44",
+          "text": "oneclient.sfx",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a45",
+          "text": "play.vidyard",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a46",
+          "text": "play.vidyard.com",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a47",
+          "text": "px.owneriq",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q5-a48",
+          "text": "px.owneriq.net",
+          "citedDocumentIds": []
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q5-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a2",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a3",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a4",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a5",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a6",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a7",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a8",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a9",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a10",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a11",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a12",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a13",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a14",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a15",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a16",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a17",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a18",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a19",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a20",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a21",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a22",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a23",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a24",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a25",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a26",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a27",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a28",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a29",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a30",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a31",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a32",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a33",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a34",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a35",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a36",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a37",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a38",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a39",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a40",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a41",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a42",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a43",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a44",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a45",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a46",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a47",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q5-a48",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a10",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a11",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a12",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a13",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a14",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a15",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a16",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a17",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a18",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a19",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a20",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a21",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a22",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a23",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a24",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a25",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a26",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a27",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a28",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a29",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a30",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a31",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a32",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a33",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a34",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a35",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a36",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a37",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a38",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a39",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a40",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a41",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a42",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a43",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a44",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a45",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a46",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a47",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q5-a48",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "cisco-8b-q5-a1",
+          "cisco-8b-q5-a2",
+          "cisco-8b-q5-a3",
+          "cisco-8b-q5-a4",
+          "cisco-8b-q5-a5",
+          "cisco-8b-q5-a6",
+          "cisco-8b-q5-a7",
+          "cisco-8b-q5-a8",
+          "cisco-8b-q5-a9",
+          "cisco-8b-q5-a10",
+          "cisco-8b-q5-a11",
+          "cisco-8b-q5-a12",
+          "cisco-8b-q5-a13",
+          "cisco-8b-q5-a14",
+          "cisco-8b-q5-a15",
+          "cisco-8b-q5-a16",
+          "cisco-8b-q5-a17",
+          "cisco-8b-q5-a18",
+          "cisco-8b-q5-a19",
+          "cisco-8b-q5-a20",
+          "cisco-8b-q5-a21",
+          "cisco-8b-q5-a22",
+          "cisco-8b-q5-a23",
+          "cisco-8b-q5-a24",
+          "cisco-8b-q5-a25",
+          "cisco-8b-q5-a26",
+          "cisco-8b-q5-a27",
+          "cisco-8b-q5-a28",
+          "cisco-8b-q5-a29",
+          "cisco-8b-q5-a30",
+          "cisco-8b-q5-a31",
+          "cisco-8b-q5-a32",
+          "cisco-8b-q5-a33",
+          "cisco-8b-q5-a34",
+          "cisco-8b-q5-a35",
+          "cisco-8b-q5-a36",
+          "cisco-8b-q5-a37",
+          "cisco-8b-q5-a38",
+          "cisco-8b-q5-a39",
+          "cisco-8b-q5-a40",
+          "cisco-8b-q5-a41",
+          "cisco-8b-q5-a42",
+          "cisco-8b-q5-a43",
+          "cisco-8b-q5-a44",
+          "cisco-8b-q5-a45",
+          "cisco-8b-q5-a46",
+          "cisco-8b-q5-a47",
+          "cisco-8b-q5-a48"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [
+        "high_severity_alerts.json"
+      ],
+      "claims": [
+        {
+          "id": "cisco-8b-q6-a1",
+          "text": "2025-01-22t19:00:00.000z",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "high_severity_alerts.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q6-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [
+            "high_severity_alerts.json"
+          ],
+          "reasons": [
+            "invalid-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "cisco-8b-q6-a1"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": []
+        },
+        {
+          "id": "cisco-8b-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": []
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q7-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        },
+        {
+          "claimId": "cisco-8b-q7-a2",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "cisco-8b-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "cisco-8b-q7-a1",
+          "cisco-8b-q7-a2"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "Cisco 8B",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "cisco-8b-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": []
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "cisco-8b-q8-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "missing-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "cisco-8b-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "cisco-8b-q8-a1"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q3-a1",
+          "text": "shutchenson",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q4-a1",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q4-a2",
+          "text": "google-authenticator.burleson-appliance.net",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q4-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q4-a1",
+          "deepseek-v3-q4-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q5-a1",
+          "text": "185.188.32.26",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q5-a2",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q5-a3",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q5-a4",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q5-a4",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q5-a1",
+          "deepseek-v3-q5-a2",
+          "deepseek-v3-q5-a3",
+          "deepseek-v3-q5-a4"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q6-a1",
+          "text": "2025-01-22 19:00",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "deepseek-v3-q7-a1",
+          "deepseek-v3-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "DeepSeek V3",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "deepseek-v3-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        },
+        {
+          "id": "deepseek-v3-q8-a2",
+          "text": "c2 server",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "deepseek-v3-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "deepseek-v3-q8-a2",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "insufficient-direct-support"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "deepseek-v3-q8-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "deepseek-v3-q8-a2",
+          "challenged": true,
+          "findings": [
+            {
+              "kind": "weak-support",
+              "documentIds": [
+                "high_activity_external_dest_result.json",
+                "suricata_alerts_result.json"
+              ]
+            }
+          ]
+        }
+      ],
+      "judge": {
+        "decision": "accept-with-limitations",
+        "acceptedClaimIds": [
+          "deepseek-v3-q8-a1"
+        ],
+        "rejectedClaimIds": [
+          "deepseek-v3-q8-a2"
+        ],
+        "reason": "some-claims-challenged",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q3-a1",
+          "text": "shutchenson",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q4-a1",
+          "text": "appointedtimeagriculture.com",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q4-a2",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q4-a3",
+          "text": "bttrack.com",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q4-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q4-a3",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q4-a1",
+          "ollama-3-1-70b-q4-a2",
+          "ollama-3-1-70b-q4-a3"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q5-a1",
+          "text": "185.188.32.26",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q5-a2",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q5-a3",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q5-a4",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q5-a4",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q5-a1",
+          "ollama-3-1-70b-q5-a2",
+          "ollama-3-1-70b-q5-a3",
+          "ollama-3-1-70b-q5-a4"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q6-a1",
+          "text": "2025-01-22 19:00 utc",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "ollama-3-1-70b-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "ollama-3-1-70b-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q7-a1",
+          "ollama-3-1-70b-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "ollama-3-1-70b-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "ollama-3-1-70b-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "ollama-3-1-70b-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "ollama-3-1-70b-q8-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q3-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q4-a1",
+          "text": "appointedtimeagriculture.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a2",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a3",
+          "text": "bttrack.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a4",
+          "text": "c.go-mpulse.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a5",
+          "text": "dmpsync.3lift.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a6",
+          "text": "dpm.demdex.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a7",
+          "text": "ds.reson8.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a8",
+          "text": "google-authenticator.burleson-appliance.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a9",
+          "text": "jadserve.postrelease.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a10",
+          "text": "mscom.demdex.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q4-a11",
+          "text": "play.vidyard.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a7",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a8",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a9",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a10",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q4-a11",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a10",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q4-a11",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q4-a1",
+          "gpt-4-q4-a2",
+          "gpt-4-q4-a3",
+          "gpt-4-q4-a4",
+          "gpt-4-q4-a5",
+          "gpt-4-q4-a6",
+          "gpt-4-q4-a7",
+          "gpt-4-q4-a8",
+          "gpt-4-q4-a9",
+          "gpt-4-q4-a10",
+          "gpt-4-q4-a11"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q5-a1",
+          "text": "104.18.8.76",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a2",
+          "text": "104.21.64.1",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a3",
+          "text": "151.101.1.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a4",
+          "text": "192.132.33.69",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a5",
+          "text": "217.70.186.109",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a6",
+          "text": "35.71.139.29",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a7",
+          "text": "35.84.233.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a8",
+          "text": "44.237.90.153",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a9",
+          "text": "52.32.135.66",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q5-a10",
+          "text": "82.221.136.26",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a7",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a8",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a9",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q5-a10",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q5-a10",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q5-a1",
+          "gpt-4-q5-a2",
+          "gpt-4-q5-a3",
+          "gpt-4-q5-a4",
+          "gpt-4-q5-a5",
+          "gpt-4-q5-a6",
+          "gpt-4-q5-a7",
+          "gpt-4-q5-a8",
+          "gpt-4-q5-a9",
+          "gpt-4-q5-a10"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q6-a1",
+          "text": "2025-01-22 19:00",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q7-a1",
+          "gpt-4-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4-q8-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q2-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q2-a2",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q2-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q2-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q2-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q2-a1",
+          "gpt-4o-q2-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q3-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q4-a1",
+          "text": "appointedtimeagriculture.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q4-a2",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q4-a3",
+          "text": "bttrack.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q4-a4",
+          "text": "google-authenticator.burleson-appliance.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q4-a5",
+          "text": "jadserve.postrelease.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q4-a6",
+          "text": "play.vidyard.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q4-a6",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q4-a1",
+          "gpt-4o-q4-a2",
+          "gpt-4o-q4-a3",
+          "gpt-4o-q4-a4",
+          "gpt-4o-q4-a5",
+          "gpt-4o-q4-a6"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q5-a1",
+          "text": "104.18.8.76",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a2",
+          "text": "104.21.64.1",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a3",
+          "text": "151.101.1.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a4",
+          "text": "192.132.33.69",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a5",
+          "text": "217.70.186.109",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a6",
+          "text": "35.71.139.29",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a7",
+          "text": "35.84.233.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a8",
+          "text": "44.237.90.153",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a9",
+          "text": "52.32.135.66",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q5-a10",
+          "text": "82.221.136.26",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a7",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a8",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a9",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a10",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q5-a10",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q5-a1",
+          "gpt-4o-q5-a2",
+          "gpt-4o-q5-a3",
+          "gpt-4o-q5-a4",
+          "gpt-4o-q5-a5",
+          "gpt-4o-q5-a6",
+          "gpt-4o-q5-a7",
+          "gpt-4o-q5-a8",
+          "gpt-4o-q5-a9",
+          "gpt-4o-q5-a10"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q6-a1",
+          "text": "2025-01-22 19:00",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "gpt-4o-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-4o-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-4o-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q7-a1",
+          "gpt-4o-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-4o",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-4o-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-4o-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-4o-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-4o-q8-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q1-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q1-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q2-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q2-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q2-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q3-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 4,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q4-a1",
+          "text": "appointedtimeagriculture.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a2",
+          "text": "authenticatoor.org",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a3",
+          "text": "bttrack.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a4",
+          "text": "c.go-mpulse.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a5",
+          "text": "dmpsync.3lift.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a6",
+          "text": "dpm.demdex.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a7",
+          "text": "ds.reson8.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a8",
+          "text": "google-authenticator.burleson-appliance.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a9",
+          "text": "jadserve.postrelease.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a10",
+          "text": "mscom.demdex.net",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q4-a11",
+          "text": "play.vidyard.com",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q4-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a7",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a8",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a9",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a10",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a11",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q4-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a10",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q4-a11",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q4-a1",
+          "gpt-5-2-q4-a2",
+          "gpt-5-2-q4-a3",
+          "gpt-5-2-q4-a4",
+          "gpt-5-2-q4-a5",
+          "gpt-5-2-q4-a6",
+          "gpt-5-2-q4-a7",
+          "gpt-5-2-q4-a8",
+          "gpt-5-2-q4-a9",
+          "gpt-5-2-q4-a10",
+          "gpt-5-2-q4-a11"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q5-a1",
+          "text": "104.18.8.76",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a2",
+          "text": "104.21.64.1",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a3",
+          "text": "151.101.1.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a4",
+          "text": "192.132.33.69",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a5",
+          "text": "217.70.186.109",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a6",
+          "text": "35.71.139.29",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a7",
+          "text": "35.84.233.181",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a8",
+          "text": "44.237.90.153",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a9",
+          "text": "52.32.135.66",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q5-a10",
+          "text": "82.221.136.26",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a4",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a5",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a6",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a7",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a8",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a9",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a10",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a3",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a4",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a5",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a6",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a7",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a8",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a9",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q5-a10",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q5-a1",
+          "gpt-5-2-q5-a2",
+          "gpt-5-2-q5-a3",
+          "gpt-5-2-q5-a4",
+          "gpt-5-2-q5-a5",
+          "gpt-5-2-q5-a6",
+          "gpt-5-2-q5-a7",
+          "gpt-5-2-q5-a8",
+          "gpt-5-2-q5-a9",
+          "gpt-5-2-q5-a10"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q6-a1",
+          "text": "2025-01-22 19:00",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-2-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-2-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-2-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q7-a1",
+          "gpt-5-2-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5.2",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-2-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-2-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-2-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-2-q8-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 1,
+      "noAnswer": false,
+      "unknownCitations": [
+        "high_severity_alerts"
+      ],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q1-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "high_severity_alerts",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q1-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [
+            "high_severity_alerts"
+          ],
+          "reasons": [
+            "invalid-citation"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q1-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "gpt-5-mini-q1-a1"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 2,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q2-a1",
+          "text": "10.1.17.215",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-mini-q2-a2",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q2-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-mini-q2-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q2-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-mini-q2-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q2-a1",
+          "gpt-5-mini-q2-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 3,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q3-a1",
+          "text": "desktop-l8c5gsj",
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q3-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q3-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q3-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 4,
+      "noAnswer": true,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q4-a1",
+          "text": "No answer extracted",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q4-a1",
+          "decision": "rejected",
+          "supportingDocumentIds": [],
+          "invalidCitationIds": [],
+          "reasons": [
+            "insufficient-direct-support"
+          ]
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q4-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "abstain",
+        "acceptedClaimIds": [],
+        "rejectedClaimIds": [
+          "gpt-5-mini-q4-a1"
+        ],
+        "reason": "no-valid-evidence",
+        "recommendedAction": "escalate-to-human"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 5,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q5-a1",
+          "text": "192.132.33.69",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-mini-q5-a2",
+          "text": "217.70.186.109",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-mini-q5-a3",
+          "text": "82.221.136.26",
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q5-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-mini-q5-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-mini-q5-a3",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q5-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-mini-q5-a2",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-mini-q5-a3",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q5-a1",
+          "gpt-5-mini-q5-a2",
+          "gpt-5-mini-q5-a3"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 6,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q6-a1",
+          "text": "2025-01-22 19:00",
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q6-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q6-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q6-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 7,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q7-a1",
+          "text": "45.125.66.252",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "id": "gpt-5-mini-q7-a2",
+          "text": "45.125.66.32",
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q7-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        },
+        {
+          "claimId": "gpt-5-mini-q7-a2",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q7-a1",
+          "challenged": false,
+          "findings": []
+        },
+        {
+          "claimId": "gpt-5-mini-q7-a2",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q7-a1",
+          "gpt-5-mini-q7-a2"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "provider": "GPT-5-mini",
+      "question": 8,
+      "noAnswer": false,
+      "unknownCitations": [],
+      "claims": [
+        {
+          "id": "gpt-5-mini-q8-a1",
+          "text": "5.252.153.241",
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ]
+        }
+      ],
+      "verifications": [
+        {
+          "claimId": "gpt-5-mini-q8-a1",
+          "decision": "accepted",
+          "supportingDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "invalidCitationIds": [],
+          "reasons": []
+        }
+      ],
+      "skepticReviews": [
+        {
+          "claimId": "gpt-5-mini-q8-a1",
+          "challenged": false,
+          "findings": []
+        }
+      ],
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "gpt-5-mini-q8-a1"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    }
+  ]
+}
