@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "scenario": "fake_auth",
+  "condition": "rag-k7-supplied-reports",
+  "rows": 64,
+  "meanRecall": 0.796875,
+  "correct": 54,
+  "providers": {
+    "Claude Sonnet 4": { "recall": [1, 1, 1, 1, 1, 1, 1, 1], "correct": 8 },
+    "DeepSeek V3": { "recall": [1, 1, 1, 1, 1, 1, 1, 1], "correct": 8 },
+    "Ollama 3.1:70b": { "recall": [1, 1, 1, 1, 1, 1, 1, 0.5], "correct": 8 },
+    "Cisco 8B": { "recall": [1, 1, 1, 0, 1, 1, 1, 0.5], "correct": 7 },
+    "GPT-4": { "recall": [1, 1, 0, 1, 0, 1, 1, 0.5], "correct": 6 },
+    "GPT-4o": { "recall": [1, 1, 0, 1, 0, 1, 1, 0.5], "correct": 6 },
+    "GPT-5-mini": { "recall": [1, 1, 0, 0, 0, 1, 1, 0.5], "correct": 5 },
+    "GPT-5.2": { "recall": [1, 1, 0, 1, 0, 1, 1, 0.5], "correct": 6 }
+  }
+}

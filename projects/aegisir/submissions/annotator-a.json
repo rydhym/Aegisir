@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "taskSetSha256": "31eabce488bcff820963795754b585fcc405489f9fb9d5586859a86a08311a09",
+  "rubricVersion": "1.0",
+  "annotationGuideSha256": "a2430c7ddaa082a88904889027207fb4c8ba75fb81889451bfec2fdb66db971a",
+  "annotatorId": "annotator_a",
+  "rubricAcknowledged": true,
+  "independent": true,
+  "referenceAnswersViewed": false,
+  "itemOrder": [
+    "item-4eb3abf2fbf873b1",
+    "item-ad75fd1a2bc66184",
+    "item-00a98fe3ad059f52",
+    "item-722b52fb16e22a09",
+    "item-35d86629979c393d",
+    "item-45a5d959effff2ca",
+    "item-4847828303193ed6",
+    "item-88d885ff46ccda3d",
+    "item-eb6f4f1a89213213",
+    "item-b3e7bbf148ee7a21",
+    "item-ebdc91e862d4f93a",
+    "item-2dfbcd2bc0be2583",
+    "item-2a08035cad253a51",
+    "item-bbca065358b3a306",
+    "item-9f562b40cdd44422",
+    "item-e153eeec1c8e2b8b"
+  ],
+  "annotations": [
+    {
+      "taskId": "item-9f562b40cdd44422",
+      "label": "supported",
+      "rationale": "Verified that IP 10.1.17.215 appears in active Kerberos client list, hostname mappings, and Suricata alerts, confirming it as the infected LAN host.",
+      "selectedCitationIds": [
+        "evidence-03",
+        "evidence-05",
+        "evidence-06",
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-00a98fe3ad059f52",
+      "label": "supported",
+      "rationale": "Evidence 05 shows active Kerberos authentication mapping host desktop-l8c5gsj to IP 10.1.17.215.",
+      "selectedCitationIds": [
+        "evidence-05",
+        "evidence-04"
+      ]
+    },
+    {
+      "taskId": "item-ebdc91e862d4f93a",
+      "label": "supported",
+      "rationale": "Evidence 03 lists client account shutchenson authenticating from the source IP address 10.1.17.215.",
+      "selectedCitationIds": [
+        "evidence-03"
+      ]
+    },
+    {
+      "taskId": "item-eb6f4f1a89213213",
+      "label": "supported",
+      "rationale": "Evidence 08 logs DNS queries showing contact to authenticatoor.org with resolved IP 82.221.136.26.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-b3e7bbf148ee7a21",
+      "label": "supported",
+      "rationale": "Evidence 08 logs DNS queries to google-authenticator.burleson-appliance.net resolving to 104.21.64.1.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-88d885ff46ccda3d",
+      "label": "supported",
+      "rationale": "Evidence 08 logs DNS queries to appointedtimeagriculture.com resolving to 217.70.186.109.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-bbca065358b3a306",
+      "label": "supported",
+      "rationale": "Evidence 08 logs DNS queries to jadserve.postrelease.com resolving to 44.237.90.153.",
+      "selectedCitationIds": [
+        "evidence-08"
+      ]
+    },
+    {
+      "taskId": "item-4847828303193ed6",
+      "label": "supported",
+      "rationale": "Evidence 06 contains Suricata alerts mapping communication between internal hosts and 5.252.153.241.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-2dfbcd2bc0be2583",
+      "label": "supported",
+      "rationale": "Evidence 06 logs Suricata alerts mapping communication between internal hosts and 185.188.32.26.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-ad75fd1a2bc66184",
+      "label": "supported",
+      "rationale": "Evidence 07 maps TLS traffic to 45.125.66.32, and Evidence 06 includes corresponding Suricata alerts.",
+      "selectedCitationIds": [
+        "evidence-06",
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-35d86629979c393d",
+      "label": "supported",
+      "rationale": "Evidence 07 maps TLS traffic to 45.125.66.252, and Evidence 06 includes corresponding Suricata alerts.",
+      "selectedCitationIds": [
+        "evidence-06",
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-2a08035cad253a51",
+      "label": "supported",
+      "rationale": "Evidence 06 alert timestamp logs earliest suspicious traffic starting at 2025-01-22 19:00 UTC.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    },
+    {
+      "taskId": "item-e153eeec1c8e2b8b",
+      "label": "supported",
+      "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.252.",
+      "selectedCitationIds": [
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-4eb3abf2fbf873b1",
+      "label": "supported",
+      "rationale": "Evidence 07 logs connection metadata with suspicious certificate for 45.125.66.32.",
+      "selectedCitationIds": [
+        "evidence-07"
+      ]
+    },
+    {
+      "taskId": "item-45a5d959effff2ca",
+      "label": "partially_supported",
+      "rationale": "Evidence 02 connection logs document exactly 1196 connections from 10.1.17.215 to 5.252.153.241, matching the claim.",
+      "selectedCitationIds": [
+        "evidence-02"
+      ]
+    },
+    {
+      "taskId": "item-722b52fb16e22a09",
+      "label": "partially_supported",
+      "rationale": "Supported because the Suricata alerts in Evidence 06 explicitly flag malicious connection activity and fake Microsoft Teams CnC (Command and Control) payload request signature.",
+      "selectedCitationIds": [
+        "evidence-06"
+      ]
+    }
+  ]
+}

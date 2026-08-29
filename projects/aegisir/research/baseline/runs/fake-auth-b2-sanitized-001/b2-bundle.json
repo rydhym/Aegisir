@@ -1,0 +1,1267 @@
+{
+  "schemaVersion": "1.0",
+  "phase": "A-extension-input",
+  "scenario": "fake_auth",
+  "upstreamCommit": "f27465aedc46d16c4a4b31eb4b09a3c4e7ffbf02",
+  "scorerParserSha256": "6d906c0148134bc0ddc3feb6eb574bebb27974cdc7b5305cd9faf49891fd7199",
+  "referenceAnswersRead": false,
+  "groundTruthFieldsIncluded": false,
+  "source": "supplied-paper-b2-reports",
+  "reports": [
+    {
+      "provider": "Claude Sonnet 4",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+      "reportSha256": "82692bbdf488f286ac8c37f9a6a69794970681a8cd4cd37562c05adce1cf2907",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "shutchenson"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "appointedtimeagriculture.com (217.70.186.109)",
+            "authenticatoor.org (82.221.136.26)",
+            "google-authenticator.burleson-appliance.net (104.21.64.1)",
+            "jadserve.postrelease.com (44.237.90.153)"
+          ],
+          "citedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "185.188.32.26",
+            "45.125.66.252",
+            "45.125.66.32",
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00 utc"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "196) from infected host 10.1.17.215. this is a c2 server based on suricata alerts indicating \"et malware fake microsoft teams cnc payload request\" and powershell file requests.",
+            "5.252.153.241 received the most connections (1"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "Cisco 8B",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_cisco.md",
+      "reportSha256": "a153dcc5f65aae17ae5cd84a8acbd67207b87f3fe2d4567dfdc0d35ac7bfe91c",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "shutchenson"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "10.1.17.215",
+            "5.252.153.241",
+            "et info ps1 powershell file request",
+            "et malware fake microsoft teams cnc payload request (get)",
+            "img-s-msn-com.akamaized.net",
+            "oneclient.sfx.ms",
+            "px.owneriq.net"
+          ],
+          "citedDocumentIds": [],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "10.1.17.215",
+            "104.18.8.76",
+            "104.21.64.1",
+            "151.101.1.181",
+            "185.188.32.26",
+            "192.132.33.69",
+            "217.70.186.109",
+            "23.199.168.146",
+            "23.205.110.12",
+            "23.205.110.59",
+            "23.207.164.186",
+            "23.212.73.35",
+            "23.41.241.15",
+            "23.55.124.236",
+            "23.55.125.39",
+            "3.82.67.153",
+            "35.71.139.29",
+            "35.84.233.181",
+            "44.237.90.153",
+            "45.125.66.252",
+            "45.125.66.32",
+            "5.252.153.241",
+            "52.32.135.66",
+            "82.221.136.26",
+            "ag.innovid",
+            "ag.innovid.com",
+            "appointedtimeagriculture.com",
+            "assets.adobedtm",
+            "assets.adobedtm.com",
+            "authenticatoor.org",
+            "bttrack.com",
+            "c.go-mpulse.net",
+            "com.akamaized",
+            "dmpsync.3lift.com",
+            "dpm.demdex",
+            "dpm.demdex.net",
+            "ds.reson8.com",
+            "img-s-msn-com.akamaized.net",
+            "jadserve.postrelease",
+            "jadserve.postrelease.com",
+            "mpulse.net",
+            "mscom.demdex",
+            "mscom.demdex.net",
+            "oneclient.sfx",
+            "play.vidyard",
+            "play.vidyard.com",
+            "px.owneriq",
+            "px.owneriq.net"
+          ],
+          "citedDocumentIds": [],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22t19:00:00.000z"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "high_severity_alerts.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "DeepSeek V3",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_deepseek.md",
+      "reportSha256": "f533d2a0b692baadf661d208eb3b7b73f37cfaa257a7e5cc19f6373b729607b2",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "shutchenson"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "authenticatoor.org",
+            "google-authenticator.burleson-appliance.net"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "185.188.32.26",
+            "45.125.66.252",
+            "45.125.66.32",
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241",
+            "c2 server"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "Ollama 3.1:70b",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_ollama.md",
+      "reportSha256": "1bee42cd228b5b8eba7ee10a4dffbf7c156e00faf2ec5818aeb9436394736700",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "shutchenson"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "appointedtimeagriculture.com",
+            "authenticatoor.org",
+            "bttrack.com"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "185.188.32.26",
+            "45.125.66.252",
+            "45.125.66.32",
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00 utc"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "GPT-4",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_openai_gpt4.md",
+      "reportSha256": "cb072ff14199545bee505e35acdc6de6ac775b850a8275f1acee9afac7deb2a5",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "appointedtimeagriculture.com",
+            "authenticatoor.org",
+            "bttrack.com",
+            "c.go-mpulse.net",
+            "dmpsync.3lift.com",
+            "dpm.demdex.net",
+            "ds.reson8.com",
+            "google-authenticator.burleson-appliance.net",
+            "jadserve.postrelease.com",
+            "mscom.demdex.net",
+            "play.vidyard.com"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "104.18.8.76",
+            "104.21.64.1",
+            "151.101.1.181",
+            "192.132.33.69",
+            "217.70.186.109",
+            "35.71.139.29",
+            "35.84.233.181",
+            "44.237.90.153",
+            "52.32.135.66",
+            "82.221.136.26"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "GPT-4o",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_openai_gpt4o.md",
+      "reportSha256": "494af5255c28d898fe1535f264fefa90cb0f785c0e97e8497f40c27374a73897",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "10.1.17.215",
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "appointedtimeagriculture.com",
+            "authenticatoor.org",
+            "bttrack.com",
+            "google-authenticator.burleson-appliance.net",
+            "jadserve.postrelease.com",
+            "play.vidyard.com"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "104.18.8.76",
+            "104.21.64.1",
+            "151.101.1.181",
+            "192.132.33.69",
+            "217.70.186.109",
+            "35.71.139.29",
+            "35.84.233.181",
+            "44.237.90.153",
+            "52.32.135.66",
+            "82.221.136.26"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "GPT-5.2",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_openai_gpt52.md",
+      "reportSha256": "17489371f3e62bc6483ddce783316f5f6bfd385cb77ac4c3756d4a5b301aa167",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [
+            "appointedtimeagriculture.com",
+            "authenticatoor.org",
+            "bttrack.com",
+            "c.go-mpulse.net",
+            "dmpsync.3lift.com",
+            "dpm.demdex.net",
+            "ds.reson8.com",
+            "google-authenticator.burleson-appliance.net",
+            "jadserve.postrelease.com",
+            "mscom.demdex.net",
+            "play.vidyard.com"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "104.18.8.76",
+            "104.21.64.1",
+            "151.101.1.181",
+            "192.132.33.69",
+            "217.70.186.109",
+            "35.71.139.29",
+            "35.84.233.181",
+            "44.237.90.153",
+            "52.32.135.66",
+            "82.221.136.26"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "GPT-5-mini",
+      "reportPath": "evaluation/fake_auth/llm_reports/fake_auth_openai_gpt5mini.md",
+      "reportSha256": "03dd4208659317bed37ac31b64d0a910e16f7d2ff30dc9f4f1622ca185d90a42",
+      "outputs": [
+        {
+          "question": 1,
+          "finalAnswerTokens": [
+            "10.1.17.215"
+          ],
+          "citedDocumentIds": [
+            "high_severity_alerts",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 2,
+          "finalAnswerTokens": [
+            "10.1.17.215",
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 3,
+          "finalAnswerTokens": [
+            "desktop-l8c5gsj"
+          ],
+          "citedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_clients_result.json",
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 4,
+          "finalAnswerTokens": [],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "file_downloads_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 5,
+          "finalAnswerTokens": [
+            "192.132.33.69",
+            "217.70.186.109",
+            "82.221.136.26"
+          ],
+          "citedDocumentIds": [
+            "suspicious_domains_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 6,
+          "finalAnswerTokens": [
+            "2025-01-22 19:00"
+          ],
+          "citedDocumentIds": [
+            "suricata_alerts_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json"
+          ]
+        },
+        {
+          "question": 7,
+          "finalAnswerTokens": [
+            "45.125.66.252",
+            "45.125.66.32"
+          ],
+          "citedDocumentIds": [
+            "suspicious_certificates_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "kerberos_full_services_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        },
+        {
+          "question": 8,
+          "finalAnswerTokens": [
+            "5.252.153.241"
+          ],
+          "citedDocumentIds": [
+            "high_activity_external_dest_result.json"
+          ],
+          "retrievedDocumentIds": [
+            "high_activity_external_dest_result.json",
+            "kerberos_hostnames_result.json",
+            "suricata_alerts_result.json",
+            "suspicious_certificates_result.json",
+            "suspicious_domains_result.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

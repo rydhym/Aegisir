@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "1.0",
+  "condition": "B6-extension-over-frozen-b2",
+  "parentArtifact": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+  "questionsProcessed": 8,
+  "modelInvoked": false,
+  "referenceAnswersExposed": false,
+  "actionMode": "analysis-only",
+  "results": [
+    {
+      "question": 1,
+      "claim": {
+        "id": "fake-auth-q1-final-answer",
+        "text": "10.1.17.215",
+        "citedDocumentIds": [
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_hostnames_result.json",
+          "kerberos_clients_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q1-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_hostnames_result.json",
+          "kerberos_clients_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q1-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q1-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 2,
+      "claim": {
+        "id": "fake-auth-q2-final-answer",
+        "text": "desktop-l8c5gsj",
+        "citedDocumentIds": [
+          "kerberos_hostnames_result.json",
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_full_services_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q2-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "kerberos_hostnames_result.json",
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_full_services_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q2-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q2-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 3,
+      "claim": {
+        "id": "fake-auth-q3-final-answer",
+        "text": "shutchenson",
+        "citedDocumentIds": [
+          "kerberos_clients_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_hostnames_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q3-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "kerberos_clients_result.json",
+          "suricata_alerts_result.json",
+          "kerberos_hostnames_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q3-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q3-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 4,
+      "claim": {
+        "id": "fake-auth-q4-final-answer",
+        "text": "authenticatoor.org (82.221.136.26), google-authenticator.burleson-appliance.net (104.21.64.1), appointedtimeagriculture.com (217.70.186.109), jadserve.postrelease.com (44.237.90.153)",
+        "citedDocumentIds": [
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "file_downloads_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q4-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "suspicious_domains_result.json",
+          "suricata_alerts_result.json",
+          "file_downloads_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q4-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q4-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 5,
+      "claim": {
+        "id": "fake-auth-q5-final-answer",
+        "text": "5.252.153.241, 185.188.32.26, 45.125.66.32, 45.125.66.252",
+        "citedDocumentIds": [
+          "suspicious_certificates_result.json",
+          "suricata_alerts_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q5-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "suspicious_certificates_result.json",
+          "suricata_alerts_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q5-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q5-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 6,
+      "claim": {
+        "id": "fake-auth-q6-final-answer",
+        "text": "2025-01-22 19:00 UTC",
+        "citedDocumentIds": [
+          "suricata_alerts_result.json",
+          "high_activity_external_dest_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q6-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "suricata_alerts_result.json",
+          "high_activity_external_dest_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q6-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q6-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 7,
+      "claim": {
+        "id": "fake-auth-q7-final-answer",
+        "text": "45.125.66.252, 45.125.66.32",
+        "citedDocumentIds": [
+          "suspicious_certificates_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q7-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "suspicious_certificates_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q7-final-answer",
+        "challenged": false,
+        "findings": []
+      },
+      "judge": {
+        "decision": "accept",
+        "acceptedClaimIds": [
+          "fake-auth-q7-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "all-claims-supported",
+        "recommendedAction": "record-analysis-only"
+      }
+    },
+    {
+      "question": 8,
+      "claim": {
+        "id": "fake-auth-q8-final-answer",
+        "text": "5.252.153.241 received the most connections (1,196) from infected host 10.1.17.215. This is a C2 server based on Suricata alerts indicating \"ET MALWARE Fake Microsoft Teams CnC Payload Request\" and PowerShell file requests.",
+        "citedDocumentIds": [
+          "high_activity_external_dest_result.json",
+          "suricata_alerts_result.json"
+        ]
+      },
+      "verification": {
+        "claimId": "fake-auth-q8-final-answer",
+        "decision": "accepted",
+        "supportingDocumentIds": [
+          "high_activity_external_dest_result.json",
+          "suricata_alerts_result.json"
+        ],
+        "invalidCitationIds": [],
+        "reasons": []
+      },
+      "skepticReview": {
+        "claimId": "fake-auth-q8-final-answer",
+        "challenged": true,
+        "findings": [
+          {
+            "kind": "weak-support",
+            "documentIds": [
+              "high_activity_external_dest_result.json",
+              "suricata_alerts_result.json"
+            ]
+          }
+        ]
+      },
+      "judge": {
+        "decision": "accept-with-limitations",
+        "acceptedClaimIds": [
+          "fake-auth-q8-final-answer"
+        ],
+        "rejectedClaimIds": [],
+        "reason": "some-claims-challenged",
+        "recommendedAction": "record-analysis-only"
+      }
+    }
+  ]
+}

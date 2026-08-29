@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "runKind": "artifact-verification",
+  "phase": "A",
+  "conditionId": "faithful-b2-artifact-inputs",
+  "paper": {
+    "arxivId": "2603.18196",
+    "repository": "https://github.com/neu-nds2/llm-sec-incident-analysis"
+  },
+  "upstream": {
+    "commit": "f27465aedc46d16c4a4b31eb4b09a3c4e7ffbf02",
+    "licenseFile": "LICENSE"
+  },
+  "dataset": {
+    "scenarioId": "fake_auth",
+    "public": true
+  },
+  "execution": {
+    "modelInvoked": false,
+    "networkInvoked": false,
+    "purpose": "input provenance verification only"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "f89ea3a3c0835f1711fd582397c8774ef30d264a1e20ef8ffad93a451a7a2de8",
+      "bytes": 1089
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "sha256": "acc531ab5c44cab8c805051080f0f1f307cb5bdb3c95013ab031fd7e61a7eb2c",
+      "bytes": 5202
+    },
+    {
+      "path": "llm_analyzer/requirements.txt",
+      "sha256": "6818a26c8716bca473888f79a0498f3c59d784c5d38a30eadfb63747806e36ec",
+      "bytes": 892
+    },
+    {
+      "path": "llm_analyzer/analyze.py",
+      "sha256": "696e07d375dafb5382cb9d0c2920f27a9248d587319d9ec9cc5dcb0f0e71f29e",
+      "bytes": 7166
+    },
+    {
+      "path": "llm_analyzer/analyzer/security_rag.py",
+      "sha256": "f1148e6ed86aae9853c75cc77c332067b76635f86f6fd7fc7df25896b208cab2",
+      "bytes": 13794
+    },
+    {
+      "path": "scoring/analyze_cross_source.py",
+      "sha256": "6d906c0148134bc0ddc3feb6eb574bebb27974cdc7b5305cd9faf49891fd7199",
+      "bytes": 18549
+    },
+    {
+      "path": "evaluation/fake_auth/config/questions.txt",
+      "sha256": "316a84061b0e6c464cfd551fab9228c893511b923af75747b89e5825201d9c85",
+      "bytes": 1261
+    },
+    {
+      "path": "evaluation/fake_auth/config/answers.txt",
+      "sha256": "f2c9a2c51c5ee6e898c55baa631535ad2c3311488bd482c516494eb7b3307b9e",
+      "bytes": 1334
+    },
+    {
+      "path": "evaluation/fake_auth/config/network.txt",
+      "sha256": "43491dc27b10405c6c3e15f881c7aa8eb39c071e8c3f95f0904f8879089d57ef",
+      "bytes": 449
+    },
+    {
+      "path": "evaluation/fake_auth/Readme.md",
+      "sha256": "9d0bd4582d23a2658f931e181987cb61eebf7318ced643fa56360862061d2fc9",
+      "bytes": 1524
+    },
+    {
+      "path": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+      "sha256": "82692bbdf488f286ac8c37f9a6a69794970681a8cd4cd37562c05adce1cf2907",
+      "bytes": 17221
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "scenario": "fake_auth",
+  "condition": "no-rag-supplied-reports",
+  "rows": 48,
+  "meanRecall": 0.4166666666666667,
+  "correct": 20,
+  "providers": {
+    "Claude Sonnet 4": { "recall": [1, 1, 1, 0, 0, 1, 0, 0], "correct": 4 },
+    "DeepSeek V3": { "recall": [1, 1, 1, 0, 0, 1, 0, 0], "correct": 4 },
+    "GPT-4": { "recall": [1, 1, 0, 0, 0, 1, 0, 0], "correct": 3 },
+    "GPT-4o": { "recall": [1, 1, 0, 0, 0, 1, 0, 0], "correct": 3 },
+    "GPT-5-mini": { "recall": [1, 1, 0, 0, 0, 1, 0, 0], "correct": 3 },
+    "GPT-5.2": { "recall": [1, 1, 0, 0, 0, 1, 0, 0], "correct": 3 }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0",
+  "taskSetSha256": "51ecf9ca3c1c14508833090bcecda292b975611fff4baf2197857207ada65609",
+  "sourceProvider": "Claude Sonnet 4",
+  "sourceReportPath": "evaluation/fake_auth/llm_reports/fake_auth_anthropic.md",
+  "sourceReportSha256": "82692bbdf488f286ac8c37f9a6a69794970681a8cd4cd37562c05adce1cf2907",
+  "referenceAnswersIncluded": false,
+  "evidenceMappings": [
+    {
+      "blindedDocumentId": "evidence-01",
+      "originalDocumentId": "file_downloads_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-02",
+      "originalDocumentId": "high_activity_external_dest_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-03",
+      "originalDocumentId": "kerberos_clients_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-04",
+      "originalDocumentId": "kerberos_full_services_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-05",
+      "originalDocumentId": "kerberos_hostnames_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-06",
+      "originalDocumentId": "suricata_alerts_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-07",
+      "originalDocumentId": "suspicious_certificates_result.json"
+    },
+    {
+      "blindedDocumentId": "evidence-08",
+      "originalDocumentId": "suspicious_domains_result.json"
+    }
+  ],
+  "taskMappings": [
+    {
+      "taskId": "item-22bd29699b13bdd1",
+      "originalClaimId": "claude-sonnet-4-q1-a1",
+      "questionId": 1
+    },
+    {
+      "taskId": "item-fd572a56ebc21d80",
+      "originalClaimId": "claude-sonnet-4-q2-a1",
+      "questionId": 2
+    },
+    {
+      "taskId": "item-46a3af94ef1a60a6",
+      "originalClaimId": "claude-sonnet-4-q3-a1",
+      "questionId": 3
+    },
+    {
+      "taskId": "item-dcd505d1fb2e9fb0",
+      "originalClaimId": "claude-sonnet-4-q4-a1",
+      "questionId": 4
+    },
+    {
+      "taskId": "item-adc6bd602e57d239",
+      "originalClaimId": "claude-sonnet-4-q4-a2",
+      "questionId": 4
+    },
+    {
+      "taskId": "item-14fd58dbc3bf96cb",
+      "originalClaimId": "claude-sonnet-4-q4-a3",
+      "questionId": 4
+    },
+    {
+      "taskId": "item-0c14f67ba12d12eb",
+      "originalClaimId": "claude-sonnet-4-q4-a4",
+      "questionId": 4
+    },
+    {
+      "taskId": "item-07fbea61325b2eaf",
+      "originalClaimId": "claude-sonnet-4-q5-a1",
+      "questionId": 5
+    },
+    {
+      "taskId": "item-4efd492a2c43e9b6",
+      "originalClaimId": "claude-sonnet-4-q5-a2",
+      "questionId": 5
+    },
+    {
+      "taskId": "item-fbcc12b668eb3263",
+      "originalClaimId": "claude-sonnet-4-q5-a3",
+      "questionId": 5
+    },
+    {
+      "taskId": "item-fca25bfee97e21ad",
+      "originalClaimId": "claude-sonnet-4-q5-a4",
+      "questionId": 5
+    },
+    {
+      "taskId": "item-bec83cef05e0e4ac",
+      "originalClaimId": "claude-sonnet-4-q6-a1",
+      "questionId": 6
+    },
+    {
+      "taskId": "item-3725984a819d85ab",
+      "originalClaimId": "claude-sonnet-4-q7-a1",
+      "questionId": 7
+    },
+    {
+      "taskId": "item-22dd009169fd10f1",
+      "originalClaimId": "claude-sonnet-4-q7-a2",
+      "questionId": 7
+    },
+    {
+      "taskId": "item-a15443a296e11c55",
+      "originalClaimId": "claude-sonnet-4-q8-a1",
+      "questionId": 8
+    },
+    {
+      "taskId": "item-de1bc26438b57623",
+      "originalClaimId": "claude-sonnet-4-q8-a2",
+      "questionId": 8
+    }
+  ]
+}

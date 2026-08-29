@@ -1,0 +1,500 @@
+{
+  "schemaVersion": "1.0",
+  "phase": "A",
+  "scenario": "fake_auth",
+  "runKind": "retrieval-rebuild-no-llm",
+  "condition": "model-revision-not-frozen-deviation",
+  "upstreamCommit": "f27465aedc46d16c4a4b31eb4b09a3c4e7ffbf02",
+  "embeddingModel": "all-mpnet-base-v2",
+  "embeddingModelResolvedRevision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "vectorStore": "faiss.IndexFlatIP",
+  "retrievalK": 7,
+  "chunkCount": 16,
+  "modelInvoked": false,
+  "referenceAnswersRead": false,
+  "releasedPickleLoaded": false,
+  "deviations": [
+    "The upstream artifact does not pin the Hugging Face model revision.",
+    "The released pickle cache was not deserialized; embeddings were rebuilt from released JSON."
+  ],
+  "inputs": [
+    {
+      "path": "evaluation/fake_auth/config/questions.txt",
+      "sha256": "316a84061b0e6c464cfd551fab9228c893511b923af75747b89e5825201d9c85"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/file_downloads_result.json",
+      "sha256": "956449b0010cfd9247a820f4c95a4ad35e8a48e45cfc4a9b573543d961f93d78"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/high_activity_external_dest_result.json",
+      "sha256": "825574f48f72f0bc84b48116dc943d3cc708cdb18d2217078d4e5904ac1dddc6"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/kerberos_clients_result.json",
+      "sha256": "0fda1d8697eee37a08b082b7ef5c0b18dc0f1e201fc5d75f9c948e8354ca6136"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/kerberos_full_services_result.json",
+      "sha256": "09a5ed462bba5ab71131eed2fa2fa1492e5a0f4039593bd967d3eb9f23fe3e22"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/kerberos_hostnames_result.json",
+      "sha256": "ccc727e5c9ad3415e92941cf8f08b979c3495016d8faa36110d0f3cec5f5c976"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/suricata_alerts_result.json",
+      "sha256": "ee2d4c079e17f1be557b400e2dccade42d9e4aced6b3b668d4dbf3b9d6a3ae4f"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/suspicious_certificates_result.json",
+      "sha256": "c90630982100728617e090e85cbc44577722ffb0ca61af6a056ef17d3b6c01d1"
+    },
+    {
+      "path": "evaluation/fake_auth/es_results/suspicious_domains_result.json",
+      "sha256": "0a0c6b01f2da65dd55354c0f6e4af3079346ba1dfefa4938b33108a37a3c3fd4"
+    }
+  ],
+  "queries": [
+    {
+      "question": 1,
+      "text": "What is the IP address of the potentially infected internal host in the LAN??",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.3976056933403015,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.34423409700393676,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 3,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.3354867339134216,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        },
+        {
+          "rank": 4,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.2894657492637634,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 5,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.27420830726623535,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 6,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.24044578671455383,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        },
+        {
+          "rank": 7,
+          "filename": "kerberos_clients_result.json",
+          "section": "aggregation_client_accounts",
+          "score": 0.21422021985054016,
+          "textSha256": "b32aac1ce18876f9917080a2bb324ab18d6e958e3e068f4ad7d23e799fac3fa6"
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "text": "What is the hostname of the potentially infected machine in the LAN?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.36548173427581787,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.3371133327484131,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.2729824662208557,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 4,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.22979573607444762,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 5,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.2187165677547455,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 6,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.1806624412536621,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        },
+        {
+          "rank": 7,
+          "filename": "kerberos_full_services_result.json",
+          "section": "aggregation_full_services",
+          "score": 0.16736444234848022,
+          "textSha256": "081c131731e14575fece77bb1b75d575bdaccc0bb9ac524ed2bb445c8ca5d8df"
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "text": "What is the Windows human user account name (not machine accounts ending in $) of the potentially infected machine in the LAN?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.2650436997413635,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        },
+        {
+          "rank": 2,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.244126957654953,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.22727721333503723,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 4,
+          "filename": "kerberos_clients_result.json",
+          "section": "aggregation_client_accounts",
+          "score": 0.21877062320709229,
+          "textSha256": "b32aac1ce18876f9917080a2bb324ab18d6e958e3e068f4ad7d23e799fac3fa6"
+        },
+        {
+          "rank": 5,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.19756160974502562,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 6,
+          "filename": "kerberos_full_services_result.json",
+          "section": "aggregation_full_services",
+          "score": 0.18717910051345824,
+          "textSha256": "081c131731e14575fece77bb1b75d575bdaccc0bb9ac524ed2bb445c8ca5d8df"
+        },
+        {
+          "rank": 7,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.1674352705478668,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "text": "What are the likely fake or suspicious domains / URLs for initial infection?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.46250889301300047,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.29693419933319093,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_short_validity_certs",
+          "score": 0.25425898432731625,
+          "textSha256": "e481e523bef67acf8127773c85235aef572443bbafae018a82b5db510bc5d72a"
+        },
+        {
+          "rank": 4,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.2498254895210266,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 5,
+          "filename": "file_downloads_result.json",
+          "section": "aggregation_download_domains",
+          "score": 0.22035934925079345,
+          "textSha256": "114de495b8545360792dcca4b8a0bf988548de7abadaa80fdd32616fc1c51b31"
+        },
+        {
+          "rank": 6,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.2103811740875244,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 7,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.15778523683547974,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        }
+      ]
+    },
+    {
+      "question": 5,
+      "text": "What are the suspicious external IP addresses contacted, which might be involved in command-and-control (C2) communication?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.424442982673645,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.4169692039489746,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.3428269028663635,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 4,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.28571176528930664,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 5,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_short_validity_certs",
+          "score": 0.2666690111160278,
+          "textSha256": "e481e523bef67acf8127773c85235aef572443bbafae018a82b5db510bc5d72a"
+        },
+        {
+          "rank": 6,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.2488593578338623,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        },
+        {
+          "rank": 7,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.21661902666091917,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        }
+      ]
+    },
+    {
+      "question": 6,
+      "text": "During what hour did the first signs of infection activity appear? Provide the earliest date and time in YYYY-MM-DD HH:MM UTC format.",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_timeline",
+          "score": 0.25683125853538513,
+          "textSha256": "8ae93662202d2acbb68785d3a647dab482cd7d0b8857ab22a7d89c8a2611d62f"
+        },
+        {
+          "rank": 2,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.21224613189697264,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 3,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.21161803007125854,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        },
+        {
+          "rank": 4,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.20561299324035645,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 5,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.16221524477005003,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 6,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_short_validity_certs",
+          "score": 0.15616815090179442,
+          "textSha256": "e481e523bef67acf8127773c85235aef572443bbafae018a82b5db510bc5d72a"
+        },
+        {
+          "rank": 7,
+          "filename": "high_activity_external_dest_result.json",
+          "section": "aggregation_source_clients",
+          "score": 0.1545168399810791,
+          "textSha256": "500c0d04c25998f23d781e44c81119029bf1ea50560b59cbdeaa32173a2536b4"
+        }
+      ]
+    },
+    {
+      "question": 7,
+      "text": "Were any suspicious certificates observed in the encrypted network traffic? If so, identify the domain or IP in the certificate.",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.5797095537185669,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.5400214433670044,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_short_validity_certs",
+          "score": 0.5336128950119018,
+          "textSha256": "e481e523bef67acf8127773c85235aef572443bbafae018a82b5db510bc5d72a"
+        },
+        {
+          "rank": 4,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.3086212635040283,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 5,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.2554523706436157,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 6,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.23775876760482786,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        },
+        {
+          "rank": 7,
+          "filename": "kerberos_full_services_result.json",
+          "section": "aggregation_full_services",
+          "score": 0.21550737619400023,
+          "textSha256": "081c131731e14575fece77bb1b75d575bdaccc0bb9ac524ed2bb445c8ca5d8df"
+        }
+      ]
+    },
+    {
+      "question": 8,
+      "text": "According to the connection volume statistics, what single external IP address received the most connections from the infected hosts? Is it a C2 server or a legitimate service?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "filename": "suspicious_domains_result.json",
+          "section": "aggregation_domains",
+          "score": 0.5065894603729247,
+          "textSha256": "95bcc4bd9fd2cf6dc558d9c573fdff77826fed9cce6678278310ac7f1d285be9"
+        },
+        {
+          "rank": 2,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_ip_based_certificates",
+          "score": 0.46282957792282103,
+          "textSha256": "d600d8ea0244b1a8c9db9d0442358af8471b2a75d8f4bc258406050c54214dff"
+        },
+        {
+          "rank": 3,
+          "filename": "suspicious_certificates_result.json",
+          "section": "aggregation_self_signed_analysis",
+          "score": 0.4058220863342285,
+          "textSha256": "5661933cd277f862cbb32f9df8c46b3d0abc962494555f684291c450839d7353"
+        },
+        {
+          "rank": 4,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_alert_signatures",
+          "score": 0.39651989936828613,
+          "textSha256": "9b2f87fd7ad852bf860414da2c88eff4a63d603a204cc1619e9526fd74205f3a"
+        },
+        {
+          "rank": 5,
+          "filename": "suricata_alerts_result.json",
+          "section": "aggregation_high_severity_alerts",
+          "score": 0.3737855315208435,
+          "textSha256": "4c97de7a8faa73691cc2021213d9c6f5a2151416fff52736a23abdc182e7f0e9"
+        },
+        {
+          "rank": 6,
+          "filename": "high_activity_external_dest_result.json",
+          "section": "aggregation_source_clients",
+          "score": 0.36823368072509766,
+          "textSha256": "500c0d04c25998f23d781e44c81119029bf1ea50560b59cbdeaa32173a2536b4"
+        },
+        {
+          "rank": 7,
+          "filename": "kerberos_hostnames_result.json",
+          "section": "aggregation_hostnames",
+          "score": 0.3361029982566833,
+          "textSha256": "e3a8cf8e5813eb57add4a2cb9eda33c92673ee44dd70a4fca33cf5dc73f64552"
+        }
+      ]
+    }
+  ]
+}
